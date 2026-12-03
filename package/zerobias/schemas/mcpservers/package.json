@@ -48,7 +48,7 @@
   },
   "overrides": {
     "@zerobias-org/types-core-js": "$@zerobias-org/types-core-js",
-    "@zerobias-org/logger": "3.0.9"
+    "@zerobias-org/logger": "3.0.10"
   },
   "devDependencies": {
     "@types/chai": "^5.2.3",
