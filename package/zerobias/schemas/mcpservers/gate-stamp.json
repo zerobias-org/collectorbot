@@ -1,7 +1,7 @@
 {
   "version": "0.1.3-uat.0",
   "branch": "fix/mcpservers-logger-bump",
-  "sourceHash": "516cca3723116d4e500d3f367fa4d11e33fb6b069a75cd0d1330bf05a821f781",
+  "sourceHash": "a923b885e4501a4687c027824f146667353fbc5dfe4e7bd37febfb083bf64d93",
   "testHash": "26794550eeae5de6573378da25aa084ed32eaf7d8e6a7a22f31c083ee577d6ae",
   "tasks": {
     "validate": "passed",
